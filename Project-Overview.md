@@ -6,12 +6,12 @@
 ## Slogan
  Tra cứu và mượn sách BK nhanh nhất trong tầm tay.
 
-## Mục tiêu dự án
-BKLibrary hướng đến việc cung cấp cho sinh viên Bách Khoa một công cụ dễ sử dụng để:
-- Tra cứu nhanh tài liệu học tập.
-- Đặt mượn hoặc trả sách trực tuyến.
-- Theo dõi tình trạng mượn sách và thời hạn trả.
-- Giảm tải khối lượng công việc thủ công cho thư viện.
+## Purpose and Goals (Mục đích và Mục tiêu):
+**Mục đích**: Cung cấp một ứng dụng di động tập trung giúp sinh viên BK quản lý mọi nhu cầu liên quan đến thư viện (tra cứu tài liệu, quản lý sách mượn, đặt chỗ học).
+
+**Mục tiêu**: Giảm thời gian tìm kiếm sách, giảm tình trạng quên trả sách quá hạn, và tối ưu hóa việc sử dụng không gian học tập trong thư viện.
+
+
 
 ## Đối tượng người dùng
 - Sinh viên Bách Khoa (người mượn sách).
