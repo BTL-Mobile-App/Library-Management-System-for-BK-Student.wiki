@@ -1,1 +1,24 @@
-Giới thiệu tổng quan về dự án
+#  BKLibrary – Hệ thống Quản lý Thư viện cho Sinh viên Bách Khoa
+
+## Giới thiệu
+BKLibrary là ứng dụng di động được phát triển nhằm số hóa quy trình quản lý thư viện của Trường Đại học Bách Khoa.  
+Ứng dụng giúp sinh viên dễ dàng tra cứu, đặt mượn, và theo dõi tình trạng tài liệu, đồng thời hỗ trợ thư viện trong việc quản lý hiệu quả hơn.
+
+## Mục tiêu của dự án
+- Tạo một nền tảng hiện đại, tiện lợi và thân thiện cho sinh viên.
+- Giảm thiểu thời gian mượn/trả sách tại thư viện.
+- Cải thiện khả năng tiếp cận nguồn tài liệu học tập.
+
+## Nội dung Wiki
+1. [Project Overview](Project-Overview)  
+2. [Market Research](Market-Research)  
+3. [Business Canvas](Business-Canvas)  
+4. [MVP Features](MVP-Features)  
+5. [User Flows](User-Flows)
+
+---
+
+ **Tác giả & nhóm phát triển**
+- Nhóm: L02 - NO FEAR 
+- Thành viên: [Danh sách sinh viên, MSSV, vai trò]  
+- Giảng viên hướng dẫn: [Tên GV]
