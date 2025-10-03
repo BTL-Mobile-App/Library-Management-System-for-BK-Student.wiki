@@ -4,7 +4,7 @@
 **BKLibrary – Hệ thống Quản lý Thư viện cho Sinh viên Bách Khoa**
 
 ## Slogan
- Tra cứu và mượn sách BK nhanh nhất trong tầm tay.
+ _**Tra cứu và mượn sách BK nhanh nhất trong tầm tay.**_
 
 ## Purpose and Goals (Mục đích và Mục tiêu):
 **Mục đích**: Cung cấp một ứng dụng di động tập trung giúp sinh viên BK quản lý mọi nhu cầu liên quan đến thư viện (tra cứu tài liệu, quản lý sách mượn, đặt chỗ học).
