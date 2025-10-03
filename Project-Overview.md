@@ -6,6 +6,8 @@
 ## Slogan
  _**Tra cứu và mượn sách BK nhanh nhất trong tầm tay.**_
 
+***
+
 ## Purpose and Goals (Mục đích và Mục tiêu):
 **Mục đích**: Cung cấp một ứng dụng di động tập trung giúp sinh viên BK quản lý mọi nhu cầu liên quan đến thư viện (tra cứu tài liệu, quản lý sách mượn, đặt chỗ học).
 
@@ -21,3 +23,4 @@
 ## Phạm vi ứng dụng
 - Nền tảng: Ứng dụng di động (Android/iOS)
 - Công nghệ dự kiến: React Native, kết nối MySQL / Firebase.
+> 
