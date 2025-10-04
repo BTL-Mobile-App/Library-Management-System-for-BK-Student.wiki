@@ -18,9 +18,39 @@
 
 ##  Giá trị nổi bật (Unique Value Proposition - UVP)
 
-> **BKLibrary** không chỉ là ứng dụng thư viện điện tử, mà là **nền tảng học tập thông minh** giúp sinh viên quản lý sách mượn, tài liệu học tập và hoạt động học tập dễ dàng trên điện thoại.  
-> Ứng dụng tập trung vào 3 giá trị chính:  
-> - Tự động hóa quy trình mượn/trả, nhắc hạn và quản lý tài liệu.  
-> - Thiết kế riêng cho sinh viên Bách Khoa – thân thiện, dễ dùng, di động-first.  
-> - Góp phần chuyển đổi số hoạt động thư viện trong môi trường đại học kỹ thuật.
+
+##  1. UVP Cốt Lõi (Core Unique Value Proposition)
+
+> BK Library là ứng dụng thư viện tự động hóa toàn bộ việc mượn, trả và nhắc hạn cho sinh viên Đại học Bách Khoa, đồng thời mở rộng trải nghiệm thư viện thành một không gian học tập thông minh.
+---
+
+##  2. Lợi thế cạnh tranh với Các Giải Pháp Hiện Có
+
+| **Tính năng / Giá trị** | **Website OPAC (Hiện tại)** | **Ứng dụng Ghi chú (Google Keep / Notion)** | **Trí nhớ cá nhân (62.9% SV)** | **BK Library (Giải pháp của nhóm)** |
+|--------------------------|-----------------------------|---------------------------------------------|----------------------------------|----------------------------------------|
+| **Hệ thống Nhắc nhở Quá hạn** | Yếu (chỉ qua email) | Yếu hoặc Thủ công (Dễ sai sót) | Không có (rủi ro cao) |  **Tự động & mạnh mẽ (Push Notification)** |
+| **Rủi ro bị phạt phí** | Vẫn tồn tại | Dễ sai sót | Rất cao |  **Gần như loại bỏ hoàn toàn** |
+| **Quản lý sách mượn** | Khó sử dụng, không thân thiện di động | Phải nhập thủ công | Không chính xác |  **Trực quan, Mobile-First, dễ thao tác** |
+| **Quản lý chỗ ngồi học** |  Không có |  Không có |  Không có |  **Theo dõi & đặt chỗ học theo thời gian thực** |
+| **Tích hợp dữ liệu thư viện** | Một phần (trên web) | Không có | Không có |  **Tích hợp sâu với hệ thống MSSV & sơ đồ thư viện Bách Khoa** |
+
+---
+
+##  3. Lợi Thế Bền Vững (Sustainable Advantage)
+
+**BK Library** tạo ra lợi thế bền vững thông qua **dữ liệu độc quyền** và **khả năng tích hợp sâu** mà các ứng dụng khác không thể có được.
+
+### 🔹 Tự động hóa Đáng tin cậy
+- Kết nối trực tiếp với hệ thống thư viện nội bộ để truy xuất trạng thái mượn/trả.  
+- Khả năng kết nối sâu với API hệ thống thư viện nội bộ để gửi thông báo tự động là lợi thế mà các ứng dụng bên thứ ba (như Notion hay Google Keep) không thể đạt được.
+
+### 🔹 Quản lý Không gian
+- Hợp tác chính thức với Thư viện Đại học Bách Khoa.  
+- Cung cấp **tính năng đặt chỗ học và kiểm tra tình trạng phòng đọc theo thời gian thực**.  
+- Là ứng dụng đầu tiên **kết nối không gian vật lý và thư viện số** trong cùng một nền tảng.
+
+
+
+
+
 
