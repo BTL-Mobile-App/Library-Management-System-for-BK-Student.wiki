@@ -52,7 +52,7 @@ Danh sách tính năng tối thiểu & ma trận Impact–Effort
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h2>Phần 2 — Ma trận Impact–Effort</h2>
+<!--StartFragment--><html><head></head><body><h2>Ma trận Impact–Effort</h2>
 
 Tên tính năng | Impact (High/Medium/Low) | Effort (S/M/L/XL) | Lý do / Giải thích ngắn
 -- | -- | -- | --
@@ -70,11 +70,4 @@ Hồ sơ & cài đặt quyền riêng tư | Medium | S | Tuân thủ consent & t
 Hỗ trợ/FAQ & phản hồi | Medium | S | Giảm tải hỗ trợ, thu hồi ý kiến; triển khai nhanh.
 
 
-<p><strong>Top 3 tính năng khuyến nghị cho release đầu tiên:</strong></p>
-<ol>
-<li>
-<p>Tra cứu nhanh + lọc + trạng thái sẵn có · 2) Tủ sách của tôi + gia hạn 1 chạm · 3) Nhắc hạn trả tự động.</p>
-</li>
-</ol></body></html><!--EndFragment-->
-</body>
-</html>
+
