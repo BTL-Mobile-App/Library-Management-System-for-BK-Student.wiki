@@ -2,9 +2,9 @@ Danh sách tính năng tối thiểu & ma trận Impact–Effort
 
 ## Danh sách tính năng tối thiểu (MVP)
 
-1. **Đăng nhập MSSV/SSO BK** — Xác thực tài khoản sinh viên và liên kết hồ sơ mượn thư viện.
+1. **Đăng nhập** — Xác thực tài khoản .
 
-   * Acceptance criteria — Đăng nhập bằng MSSV/BKSSO, duy trì phiên; hiển thị tên SV sau khi liên kết.
+   * Acceptance criteria — Đăng nhập, duy trì phiên.
 
 2. **Tra cứu nhanh + lọc nâng cao + trạng thái sẵn có** — Tìm theo tiêu đề/tác giả/mã sách, hiển thị “còn/đang mượn” và vị trí kệ.
 
