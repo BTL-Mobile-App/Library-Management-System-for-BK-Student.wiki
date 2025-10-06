@@ -26,27 +26,23 @@ Danh sách tính năng tối thiểu & ma trận Impact–Effort
 
    * Acceptance criteria — Tạo hold thành công; đổi trạng thái khi sách trả; gửi push trong 1 phút.
 
-7. **Đặt chỗ học/Phòng đọc cơ bản** — Xem slot trống theo khung giờ và đặt chỗ cá nhân trên di động.
-
-   * Acceptance criteria — Đặt thành công, nhận xác nhận; tránh trùng lặp trên cùng MSSV/khung giờ.
-
-8. **Lịch sử mượn theo học kỳ** — Tự nhóm lịch sử mượn theo học kỳ; hỗ trợ xuất CSV.
+7. **Lịch sử mượn theo học kỳ** — Tự nhóm lịch sử mượn theo học kỳ; hỗ trợ xuất CSV.
 
    * Acceptance criteria — Nhóm đúng theo mốc học kỳ; xuất tệp CSV thành công.
 
-9. **QR/Barcode lookup** — Quét mã vạch/ISBN để mở nhanh trang chi tiết tài liệu (không self-checkout).
+8. **QR/Barcode lookup** — Quét mã vạch/ISBN để mở nhanh trang chi tiết tài liệu (không self-checkout).
 
    * Acceptance criteria — Nhận diện EAN/ISBN hợp lệ và điều hướng đến chi tiết trong < 1s.
 
-10. **Hồ sơ & cài đặt quyền riêng tư** — Quản lý thông tin cơ bản, cài đặt thông báo, điều khoản & đồng ý sử dụng dữ liệu.
+9. **Hồ sơ & cài đặt quyền riêng tư** — Quản lý thông tin cơ bản, cài đặt thông báo, điều khoản & đồng ý sử dụng dữ liệu.
 
     * Acceptance criteria — Lưu cài đặt và consent; xóa token thiết bị khi đăng xuất.
 
-11. **Đồng bộ OPAC một chiều + cache** — Đồng bộ định kỳ khoản mượn/trả & trạng thái sách; dùng cache để tăng tốc tìm kiếm.
+10. **Đồng bộ OPAC một chiều + cache** — Đồng bộ định kỳ khoản mượn/trả & trạng thái sách; dùng cache để tăng tốc tìm kiếm.
 
     * Acceptance criteria — Job đồng bộ 15 phút/lần; sai lệch trạng thái < 2% so với OPAC.
 
-12. **Hỗ trợ/FAQ & phản hồi** — Kênh gửi lỗi/ý kiến trong app; FAQ những câu hỏi phổ biến.
+11. **Hỗ trợ/FAQ & phản hồi** — Kênh gửi lỗi/ý kiến trong app; FAQ những câu hỏi phổ biến.
 
     * Acceptance criteria — Gửi feedback thành công; mục FAQ khả dụng offline.
 
@@ -63,7 +59,6 @@ Tủ sách của tôi (Dashboard mượn) + gia hạn 1 chạm | High | M | Trun
 Đăng nhập  | High | M | Điều kiện nền để cá nhân hóa dữ liệu mượn & thông báo.
 Đồng bộ OPAC một chiều + cache | High | M | Nền tảng dữ liệu thời gian gần thực cho tìm kiếm & nhắc hạn.
 Giữ chỗ/Đặt mượn trước (Hold Queue) | High | M | Tăng khả năng tiếp cận tài liệu hot; yêu cầu logic hàng chờ.
-Đặt chỗ học/Phòng đọc cơ bản | Medium | M | Nâng trải nghiệm không gian học; mức effort vừa do quản lý slot.
 QR/Barcode lookup | Medium | S | Tiện ích mở nhanh chi tiết tài liệu tại kệ; effort thấp.
 Lịch sử mượn theo học kỳ (+ xuất CSV) | Medium | S | Giá trị quản trị học tập, dễ làm từ dữ liệu đồng bộ.
 Hồ sơ & cài đặt quyền riêng tư | Medium | S | Tuân thủ consent & tùy chọn thông báo; effort thấp.
