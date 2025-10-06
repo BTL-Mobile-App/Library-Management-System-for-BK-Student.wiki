@@ -60,7 +60,7 @@ Chi tiết tài liệu | High | S | Trang đích bắt buộc từ kết quả t
 Nhắc hạn trả tự động (Push + Email) | High | M | Trực tiếp giảm phí phạt, giải quyết “quên hạn” của đa số SV.
 Tra cứu nhanh + lọc nâng cao + trạng thái sẵn có | High | M | Tác động lớn đến thời gian tìm sách; cần tối ưu truy vấn + cache.
 Tủ sách của tôi (Dashboard mượn) + gia hạn 1 chạm | High | M | Trung tâm trải nghiệm quản lý mượn–trả; cải thiện tuân thủ hạn.
-Đăng nhập MSSV/SSO BK | High | M | Điều kiện nền để cá nhân hóa dữ liệu mượn & thông báo.
+Đăng nhập  | High | M | Điều kiện nền để cá nhân hóa dữ liệu mượn & thông báo.
 Đồng bộ OPAC một chiều + cache | High | M | Nền tảng dữ liệu thời gian gần thực cho tìm kiếm & nhắc hạn.
 Giữ chỗ/Đặt mượn trước (Hold Queue) | High | M | Tăng khả năng tiếp cận tài liệu hot; yêu cầu logic hàng chờ.
 Đặt chỗ học/Phòng đọc cơ bản | Medium | M | Nâng trải nghiệm không gian học; mức effort vừa do quản lý slot.
