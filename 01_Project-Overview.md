@@ -4,7 +4,7 @@
 **BKLibrary – Hệ thống Quản lý Thư viện cho Sinh viên Bách Khoa**
 
 ## Slogan
- _**Tra cứu và mượn sách BK nhanh nhất trong tầm tay.**_
+ _**Tra cứu và mượn sách nhanh nhất trong tầm tay.**_
 
 ***
 
