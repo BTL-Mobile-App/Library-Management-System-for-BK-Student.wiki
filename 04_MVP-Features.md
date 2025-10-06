@@ -38,11 +38,7 @@ Danh sách tính năng tối thiểu & ma trận Impact–Effort
 
     * Acceptance criteria — Lưu cài đặt và consent; xóa token thiết bị khi đăng xuất.
 
-10. **Đồng bộ OPAC một chiều + cache** — Đồng bộ định kỳ khoản mượn/trả & trạng thái sách; dùng cache để tăng tốc tìm kiếm.
-
-    * Acceptance criteria — Job đồng bộ 15 phút/lần; sai lệch trạng thái < 2% so với OPAC.
-
-11. **Hỗ trợ/FAQ & phản hồi** — Kênh gửi lỗi/ý kiến trong app; FAQ những câu hỏi phổ biến.
+10. **Hỗ trợ/FAQ & phản hồi** — Kênh gửi lỗi/ý kiến trong app; FAQ những câu hỏi phổ biến.
 
     * Acceptance criteria — Gửi feedback thành công; mục FAQ khả dụng offline.
 
@@ -57,7 +53,6 @@ Nhắc hạn trả tự động (Push + Email) | High | M | Trực tiếp giảm
 Tra cứu nhanh + lọc nâng cao + trạng thái sẵn có | High | M | Tác động lớn đến thời gian tìm sách; cần tối ưu truy vấn + cache.
 Tủ sách của tôi (Dashboard mượn) + gia hạn 1 chạm | High | M | Trung tâm trải nghiệm quản lý mượn–trả; cải thiện tuân thủ hạn.
 Đăng nhập  | High | M | Điều kiện nền để cá nhân hóa dữ liệu mượn & thông báo.
-Đồng bộ OPAC một chiều + cache | High | M | Nền tảng dữ liệu thời gian gần thực cho tìm kiếm & nhắc hạn.
 Giữ chỗ/Đặt mượn trước (Hold Queue) | High | M | Tăng khả năng tiếp cận tài liệu hot; yêu cầu logic hàng chờ.
 QR/Barcode lookup | Medium | S | Tiện ích mở nhanh chi tiết tài liệu tại kệ; effort thấp.
 Lịch sử mượn theo học kỳ (+ xuất CSV) | Medium | S | Giá trị quản trị học tập, dễ làm từ dữ liệu đồng bộ.
