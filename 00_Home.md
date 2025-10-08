@@ -19,6 +19,10 @@ BKLibrary là ứng dụng di động được phát triển nhằm số hóa qu
 ---
 
  **Tác giả & nhóm phát triển**
-- Nhóm: L02 - NO FEAR 
-- Thành viên: [Danh sách sinh viên, MSSV, vai trò]  
-- Giảng viên hướng dẫn: [Tên GV]
+- **Nhóm:** L02 - NO FEAR  
+- **Thành viên:**  
+  - Chắng Quang Minh – 2212019  
+  - Lê Nguyễn Tường Linh - 2211850
+
+
+- **Giảng viên hướng dẫn:** Hoàng Lê Hải Thanh
