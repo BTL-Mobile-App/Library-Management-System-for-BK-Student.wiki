@@ -40,14 +40,13 @@
 
 **BK Library** tạo ra lợi thế bền vững thông qua **dữ liệu độc quyền** và **khả năng tích hợp sâu** mà các ứng dụng khác không thể có được.
 
-### 🔹 Tự động hóa Đáng tin cậy
+### 🔹 Tự động hóa đáng tin cậy
 - Kết nối trực tiếp với hệ thống thư viện nội bộ để truy xuất trạng thái mượn/trả.  
 - Khả năng kết nối sâu với API hệ thống thư viện nội bộ để gửi thông báo tự động là lợi thế mà các ứng dụng bên thứ ba (như Notion hay Google Keep) không thể đạt được.
 
-### 🔹 Quản lý Không gian
+### 🔹 Quản lý không gian
 - Hợp tác chính thức với Thư viện Đại học Bách Khoa.  
-- Cung cấp **tính năng đặt chỗ học và kiểm tra tình trạng phòng đọc theo thời gian thực**.  
-- Là ứng dụng đầu tiên **kết nối không gian vật lý và thư viện số** trong cùng một nền tảng.
+- Cung cấp **tính năng đặt chỗ học ( phòng học nhóm ) và kiểm tra tình trạng phòng đọc theo thời gian thực**.  
 
 
 
