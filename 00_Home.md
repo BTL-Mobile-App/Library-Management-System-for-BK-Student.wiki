@@ -23,6 +23,6 @@ BKLibrary là ứng dụng di động được phát triển nhằm số hóa qu
 - **Thành viên:**  
   - Chắng Quang Minh – 2212019  
   - Lê Nguyễn Tường Linh - 2211850
-
+  - Nguyễn Duy Ngọc - 2333012
 
 - **Giảng viên hướng dẫn:** Hoàng Lê Hải Thanh
