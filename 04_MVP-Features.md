@@ -6,13 +6,13 @@ Danh sách tính năng tối thiểu & ma trận Impact–Effort
 
    * Acceptance criteria — Đăng nhập, duy trì phiên.
 
-2. **Tra cứu nhanh + lọc nâng cao + trạng thái sẵn có** — Tìm theo tiêu đề/tác giả/mã sách, hiển thị “còn/đang mượn” và vị trí kệ.
+2. **Tra cứu nhanh + lọc nâng cao + trạng thái sẵn có** — Tìm theo tiêu đề/tác giả, hiển thị “còn/đang mượn” và vị trí kệ.
 
    * Acceptance criteria — Kết quả trả về < 500ms trên dữ liệu cache; hiển thị trạng thái & call number.
 
-3. **Chi tiết tài liệu** — Trang chi tiết với mô tả, số bản, vị trí, hàng chờ, nút “giữ chỗ/đặt mượn”.
+3. **Chi tiết tài liệu** — Trang chi tiết với mô tả, số bản, vị trí, nút “đặt mượn - mở rộng ra giữ chỗ”.
 
-   * Acceptance criteria — Hiển thị ISBN, call number, tình trạng; mở từ kết quả tìm kiếm.
+   * Acceptance criteria — Hiển thị tình trạng sách; mở từ kết quả tìm kiếm.
 
 4. **Tủ sách của tôi (Dashboard mượn)** — Danh sách sách đang mượn với ngày đến hạn, số ngày còn lại và nút **gia hạn 1 chạm**.
 
@@ -26,9 +26,9 @@ Danh sách tính năng tối thiểu & ma trận Impact–Effort
 
    * Acceptance criteria — Tạo hold thành công; đổi trạng thái khi sách trả; gửi push trong 1 phút.
 
-7. **Lịch sử mượn theo học kỳ** — Tự nhóm lịch sử mượn theo học kỳ; hỗ trợ xuất CSV.
+7. **Lịch sử mượn theo học kỳ** — Tự nhóm lịch sử mượn theo học kỳ.
 
-   * Acceptance criteria — Nhóm đúng theo mốc học kỳ; xuất tệp CSV thành công.
+   * Acceptance criteria — Nhóm đúng theo mốc học kỳ.
 
 8. **Đặt phòng họp** — Thiết lập chức năng đặt phòng họp có các thống tin cơ bản về phòng họp đó.
 
@@ -38,7 +38,7 @@ Danh sách tính năng tối thiểu & ma trận Impact–Effort
 
     * Acceptance criteria — Lưu cài đặt và consent; xóa token thiết bị khi đăng xuất.
 
-10. **Hỗ trợ/FAQ & phản hồi** — Kênh gửi lỗi/ý kiến trong app; FAQ những câu hỏi phổ biến.
+10. **Hỗ trợ/FAQ & Live chat** — Kênh gửi lỗi/ý kiến trong app; FAQ những câu hỏi phổ biến.
 
     * Acceptance criteria — Gửi feedback thành công; mục FAQ khả dụng offline.
 
@@ -54,10 +54,10 @@ Tra cứu nhanh + lọc nâng cao + trạng thái sẵn có | High | M | Tác đ
 Tủ sách của tôi (Dashboard mượn) + gia hạn 1 chạm | High | M | Trung tâm trải nghiệm quản lý mượn–trả; cải thiện tuân thủ hạn.
 Đăng nhập  | High | M | Điều kiện nền để cá nhân hóa dữ liệu mượn & thông báo.
 Giữ chỗ/Đặt mượn trước (Hold Queue) | High | M | Tăng khả năng tiếp cận tài liệu hot; yêu cầu logic hàng chờ.
-QR/Barcode lookup | Medium | S | Tiện ích mở nhanh chi tiết tài liệu tại kệ; effort thấp.
-Lịch sử mượn theo học kỳ (+ xuất CSV) | Medium | S | Giá trị quản trị học tập, dễ làm từ dữ liệu đồng bộ.
+Đặt phòng họp | Medium | S | Tiện ích hỗ trợ, mở rộng các phòng họp tại trường, cung cấp cho sinh viên không gian học tập tham quan thư viện.
+Lịch sử mượn theo học kỳ  | Medium | S | Giá trị quản trị học tập, dễ làm từ dữ liệu đồng bộ.
 Hồ sơ & cài đặt quyền riêng tư | Medium | S | Tuân thủ consent & tùy chọn thông báo; effort thấp.
-Hỗ trợ/FAQ & phản hồi | Medium | S | Giảm tải hỗ trợ, thu hồi ý kiến; triển khai nhanh.
+Hỗ trợ FQA & Live chat | Medium | S | Giảm tải hỗ trợ, thu hồi ý kiến; triển khai nhanh.
 
 
 
