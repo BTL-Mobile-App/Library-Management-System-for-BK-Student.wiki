@@ -30,9 +30,9 @@ Danh sách tính năng tối thiểu & ma trận Impact–Effort
 
    * Acceptance criteria — Nhóm đúng theo mốc học kỳ; xuất tệp CSV thành công.
 
-8. **QR/Barcode lookup** — Quét mã vạch/ISBN để mở nhanh trang chi tiết tài liệu (không self-checkout).
+8. **Đặt phòng họp** — Thiết lập chức năng đặt phòng họp có các thống tin cơ bản về phòng họp đó.
 
-   * Acceptance criteria — Nhận diện EAN/ISBN hợp lệ và điều hướng đến chi tiết trong < 1s.
+   * Acceptance criteria — Trang chi tiết phòng họp phải hiển thị đầy đủ các thông tin cơ bản bao gồm: Tên phòng, Vị trí, Sức chứa, Tiện nghi, Trạng thái hiện tại (Đang trống / Đang họp / Bảo trì).
 
 9. **Hồ sơ & cài đặt quyền riêng tư** — Quản lý thông tin cơ bản, cài đặt thông báo, điều khoản & đồng ý sử dụng dữ liệu.
 
